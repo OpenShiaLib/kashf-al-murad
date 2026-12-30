@@ -1,14 +1,21 @@
 ---
-title: "kashf-al-murad"
+title: "Kashf al-Murad"
 description: "This language is not translated yet."
 template: splash
+prev: false
+next: false
 hero:
-  title: "kashf-al-murad"
-  tagline: "This language is not translated yet."
+  title: "Kashf al-Murad"
 ---
-# kashf-al-murad
 
-> **This language is not translated yet.**
->
-> [Read the original text](../ar/)
+<div class="eshia-stub-card">
+  <p>This language is not translated yet.</p>
+  <a class="eshia-primary-btn" href="../ar/">Read the original text</a>
+</div>
 
+<nav class="eshia-lang-bar" aria-label="Available languages">
+  <p class="eshia-lang-bar-title">Available languages</p>
+  <div class="eshia-lang-pills">
+    <a class="eshia-lang-pill" dir="rtl" href="../ar/">العربية</a>
+  </div>
+</nav>
